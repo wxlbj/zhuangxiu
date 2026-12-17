@@ -1,0 +1,14 @@
+node_modules/
+dist/
+data/
+uploads/
+runtime/
+assets-src/
+.vite/
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+screenshots/
+*.tar.gz
