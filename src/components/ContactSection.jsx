@@ -176,7 +176,7 @@ export default function ContactSection({ site, products = [], prefill }) {
                     <input
                       value={form.city}
                       onChange={(e) => setField('city', e.target.value)}
-                      placeholder="如：佛山 / 广州"
+                      placeholder="如：张家口 / 桥西区"
                       maxLength={40}
                     />
                   </label>

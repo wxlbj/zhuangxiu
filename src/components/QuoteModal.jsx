@@ -142,7 +142,7 @@ export default function QuoteModal({ open, onClose, quote, config, site }) {
                 <input
                   value={form.city}
                   onChange={(e) => setField('city', e.target.value)}
-                  placeholder="如：佛山 / 广州 / 深圳"
+                  placeholder="如：张家口 / 桥西区"
                   maxLength={40}
                 />
               </label>

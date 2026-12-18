@@ -269,7 +269,7 @@ async function main() {
     await modal.waitFor({ state: 'visible' });
     await modal.getByPlaceholder('如：王先生 / 李女士').fill('E2E客户');
     await modal.getByPlaceholder('用于接收报价与量尺预约').fill('13800138001');
-    await modal.getByPlaceholder('如：佛山 / 广州 / 深圳').fill('佛山');
+    await modal.getByPlaceholder('如：张家口 / 桥西区').fill('张家口');
     await modal.getByPlaceholder('如：本周末上午方便').fill('周末上午');
     await shot(page, '04-quote-modal');
     await modal.getByRole('button', { name: /提交并锁定报价/ }).click();
@@ -313,7 +313,7 @@ async function main() {
     await page.waitForTimeout(700);
     await contact.getByPlaceholder('如：王先生 / 李女士').fill('预约客户');
     await contact.getByPlaceholder('手机号或座机').fill('13900139000');
-    await contact.getByPlaceholder('如：佛山 / 广州').fill('广州');
+    await contact.getByPlaceholder('如：张家口 / 桥西区').fill('张家口');
     await contact.getByRole('button', { name: /提交预约 · 免费量尺/ }).click();
     await contact.locator('.contact-success').waitFor({ state: 'visible' });
     const text = await contact.locator('.contact-success').innerText();

@@ -347,7 +347,7 @@ server {
 - 不要把 `data/`、`.env` 暴露为静态目录；它们不在 `dist/` 中。
 
 ### 5. 上线前替换清单
-- 站点设置：品牌名、Logo 文案（如需图形 Logo 可替换 `public/favicon.svg` 与 `src/components/Logo.jsx`）、电话 `400-888-6688`、邮箱 `hello@jingzhu.cn`、地址、微信顾问号、ICP 备案号 `粤ICP备2026XXXXXX号`、版权文案。
+- 站点设置：品牌名、Logo 文案（如需图形 Logo 可替换 `public/favicon.svg` 与 `src/components/Logo.jsx`）、电话 `400-888-6688`、邮箱 `hello@jingzhu.cn`、地址、微信顾问号、ICP 备案号 `冀ICP备2026XXXXXX号`、版权文案。
 - 首屏与产品的「10 年质保 / 600+ 项目 / 2.8 万家庭 / 32 道质检」与业主评价「林女士/周先生/陈女士」为演示营销文案，请替换为真实可核验的数据与评价。
 - 换掉 `public/seed/` 的占位渲染图（或在后台直接上传）。
 - 修改初始管理员密码，并按需调整 `ADMIN_USERNAME` 之外的后台访问控制（例如用 Nginx 对 `/admin` 额外做 IP 白名单）。

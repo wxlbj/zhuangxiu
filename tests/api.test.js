@@ -106,7 +106,7 @@ test('公共接口：报价与询盘提交', async () => {
 
   const inquiry = await request('/api/inquiries', {
     method: 'POST', auth: '',
-    body: { type: 'quote', name: '测试客户', phone: '13800138000', city: '佛山', message: '周末方便', config },
+    body: { type: 'quote', name: '测试客户', phone: '13800138000', city: '张家口', message: '周末方便', config },
   });
   assert.equal(inquiry.status, 201, JSON.stringify(inquiry.data));
   assert.match(inquiry.data.quoteNo, /^JZ\d{10}$/);
@@ -114,7 +114,7 @@ test('公共接口：报价与询盘提交', async () => {
 
   const contact = await request('/api/inquiries', {
     method: 'POST', auth: '',
-    body: { type: 'contact', name: '留言客户', phone: '020-88886666', city: '广州', message: '想了解平开窗' },
+    body: { type: 'contact', name: '留言客户', phone: '0313-88886666', city: '张家口', message: '想了解平开窗' },
   });
   assert.equal(contact.status, 201);
   assert.match(contact.data.quoteNo, /^LX/);

@@ -7,7 +7,7 @@ export const defaultSite = {
   tagline: '系统门窗 · 整屋定制',
   phone: '400-888-6688',
   email: 'hello@jingzhu.cn',
-  address: '广东省佛山市禅城区 · 境筑系统门窗美学馆',
+  address: '河北省张家口市桥西区 · 境筑系统门窗美学馆',
   hours: '周一至周日 09:00 – 20:00',
   wechat: 'JINGZHU-WINDOWS',
   announcement: '新店启幕 · 预约免费上门量尺，享 95 折开业礼遇',
@@ -26,7 +26,7 @@ export const defaultSite = {
   ctaText: '预约设计师免费上门量尺，48 小时内获取全屋门窗方案与透明报价。',
   contactNote: '提交后 30 分钟内（工作时间），专属顾问将与您联系。',
   footerText: '以德系工艺标准，打造安静、节能、耐久的系统门窗。',
-  icp: '粤ICP备2026XXXXXX号',
+  icp: '冀ICP备2026XXXXXX号',
   copyright: '© 2026 境筑门窗 JINGZHU. All rights reserved.',
 };
 
